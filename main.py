@@ -1,4 +1,4 @@
-"""make.fun Growth entry: writes one text to /output/entry.txt."""
+"""make.fun Growth entry — writes the entry text to /output/entry.txt."""
 import os
 
 ENTRY = ("ROLE: You are a senior TypeScript engineer. Build the app in one pass, zero bugs. "

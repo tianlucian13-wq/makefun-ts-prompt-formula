@@ -10,4 +10,4 @@ Bounty: https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7
 
 The entry program is main.py. It writes the entry text to /output/entry.txt. The entry is 583 characters, within the 1–1000 character gate.
 
-How to run: python3 main.py writes the entry to /output/entry.txt.
+To run it: python3 main.py writes the entry to /output/entry.txt.
